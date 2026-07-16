@@ -1,0 +1,12 @@
+# ── secrets: NEVER upload these ──
+.env
+
+# ── personal data / generated output ──
+part2_memory.db
+reports/
+apify_debug.json
+*.log
+
+# ── python junk ──
+__pycache__/
+*.pyc
